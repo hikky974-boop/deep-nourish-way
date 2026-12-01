@@ -20,7 +20,7 @@ const FooterSection = () => (
       </div>
 
       <div>
-        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/70 mb-4">
+        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/90 mb-4">
           Navigation
         </p>
         <ul className="space-y-2 text-body text-sm text-muted-foreground">
@@ -32,7 +32,7 @@ const FooterSection = () => (
       </div>
 
       <div>
-        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/70 mb-4">
+        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/90 mb-4">
           Légal
         </p>
         <ul className="space-y-2 text-body text-sm text-muted-foreground">
@@ -54,7 +54,7 @@ const FooterSection = () => (
       </div>
 
       <div>
-        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/70 mb-4">
+        <p className="text-body text-xs tracking-[0.18em] uppercase text-foreground/90 mb-4">
           Contact
         </p>
         <p className="text-body text-sm text-muted-foreground leading-relaxed">
@@ -68,14 +68,14 @@ const FooterSection = () => (
     </div>
 
     <div className="max-w-6xl mx-auto pt-6 border-t border-border/40 text-center space-y-3">
-      <p className="text-body text-xs text-muted-foreground/50 leading-relaxed max-w-3xl mx-auto">
+      <p className="text-body text-xs text-muted-foreground leading-relaxed max-w-3xl mx-auto">
         Lunaé est un programme de bien-être et de développement personnel. Il ne constitue pas un
         dispositif médical, un traitement, une psychothérapie, ni un substitut à une consultation
         avec un professionnel de santé. Les résultats varient d’une personne à l’autre. Les utilisateurs souffrant de
         troubles du comportement alimentaire, suivant un traitement psychiatrique ou présentant des
         problèmes de santé sont invités à consulter leur médecin avant toute utilisation.
       </p>
-      <p className="text-body text-xs text-muted-foreground/70 tracking-wide">
+      <p className="text-body text-xs text-muted-foreground tracking-wide">
         © {new Date().getFullYear()} — Lunaé. Tous droits réservés.
       </p>
     </div>

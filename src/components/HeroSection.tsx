@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Zap, Headphones, ListChecks, CalendarCheck } from "lucide-react";
+import { Headphones, ListChecks, CalendarCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroDoorway from "@/assets/hero-doorway.png";
 import { quizUrl } from "@/lib/links";
@@ -9,7 +9,6 @@ import BadgeUniqueFrance from "@/components/BadgeUniqueFrance";
 const badgeShadow = { filter: "drop-shadow(0 6px 10px rgba(33,61,50,0.18))" } as const;
 
 const badges = [
-  { icon: Zap, label: "Satisfaite ou remboursée · 33 jours" },
   { icon: Headphones, label: "Audios PNL & reprogrammation neuro-émotionnelle" },
   { icon: ListChecks, label: "Exercices guidés" },
   { icon: CalendarCheck, label: "Suivi quotidien" },
@@ -78,7 +77,7 @@ const HeroSection = () => {
             Perds du poids avec une méthode douce et profonde en 33&nbsp;jours, qui reprogramme
             tes habitudes alimentaires sans privation ni frustration.
           </p>
-          <p className="text-body text-sm md:text-base text-foreground/70 max-w-md mb-8 leading-relaxed">
+          <p className="text-body text-sm md:text-base text-foreground/90 max-w-md mb-8 leading-relaxed">
             Lunaé agit sur ce que les régimes ignorent&nbsp;: tes automatismes, tes émotions et tes
             déclencheurs. Audios guidés, bouton d’urgence et coach IA t’accompagnent pendant
             33&nbsp;jours.
@@ -93,12 +92,12 @@ const HeroSection = () => {
             <button
               type="button"
               onClick={() => scrollTo("approche")}
-              className="text-body text-sm text-foreground/60 hover:text-foreground/85 transition-colors underline-offset-4 hover:underline focus:outline-none focus-visible:underline"
+              className="text-body text-sm text-foreground/90 hover:text-foreground/85 transition-colors underline-offset-4 hover:underline focus:outline-none focus-visible:underline"
             >
               Découvrir l’approche →
             </button>
           </div>
-          <p className="text-body text-xs text-foreground/70 mb-8">
+          <p className="text-body text-xs text-foreground/90 mb-8">
             Environ 4 minutes · bilan personnalisé · protocole de 33 jours proposé ensuite
           </p>
 
@@ -113,7 +112,7 @@ const HeroSection = () => {
             {badges.map((b) => (
               <div
                 key={b.label}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-full bg-card border border-border/60 text-body text-[11px] sm:text-xs text-foreground/75 max-w-full whitespace-normal sm:whitespace-nowrap shrink sm:shrink-0"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-full bg-card border border-border/60 text-body text-[11px] sm:text-xs text-foreground/90 max-w-full whitespace-normal sm:whitespace-nowrap shrink sm:shrink-0"
               >
                 <b.icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-primary shrink-0" strokeWidth={1.6} />
                 {b.label}

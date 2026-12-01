@@ -33,7 +33,7 @@ const CycleSection = () => (
             <span className="shrink-0 w-7 h-7 rounded-full border border-primary/40 text-primary text-display text-base flex items-center justify-center">
               {i + 1}
             </span>
-            <p className="text-body text-base text-foreground/80 leading-relaxed pt-0.5">
+            <p className="text-body text-base text-foreground/90 leading-relaxed pt-0.5">
               {text}
             </p>
           </motion.li>
@@ -49,7 +49,7 @@ const CycleSection = () => (
           <span className="shrink-0 w-7 h-7 rounded-full border border-primary/40 text-primary text-display text-base flex items-center justify-center">
             5
           </span>
-          <p className="text-body text-base text-foreground/80 leading-relaxed pt-0.5">
+          <p className="text-body text-base text-foreground/90 leading-relaxed pt-0.5">
             Tu t'es peut-être dit&nbsp;: le problème c'est moi. Que tu
             manques de volonté. Que les autres y arrivent mais pas toi. Cette
             pensée est fausse —{" "}

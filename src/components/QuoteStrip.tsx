@@ -16,7 +16,7 @@ const QuoteStrip = () => (
           <Star key={i} className="w-4 h-4 fill-primary text-primary" strokeWidth={1} />
         ))}
       </div>
-      <blockquote className="text-display text-xl md:text-2xl italic font-light leading-snug text-foreground/90">
+      <blockquote className="text-display text-xl md:text-2xl italic font-light leading-snug text-foreground">
         « Après 4 semaines, j'ai compris que je mangeais pour gérer mon anxiété, pas la faim.
         Je ne me cache plus. Et ça, c'est énorme pour moi. »
       </blockquote>

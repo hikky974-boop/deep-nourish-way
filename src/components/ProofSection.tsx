@@ -6,18 +6,21 @@ const testimonials = [
     name: "Mélanie D.",
     initial: "M",
     age: 38,
+    highlight: "La troisième semaine, j'ai réalisé que je n'avais pas craqué depuis 5 jours.",
     text: "Avant Lunaé, je finissais chaque soirée à grignoter devant Netflix sans vraiment avoir faim, surtout après les journées de boulot difficiles. C'était automatique. J'avais essayé les applis calories, deux régimes, rien ne tenait plus de 15 jours. Ce qui m'a surprise, c'est l'audio du soir. La troisième semaine, j'ai réalisé que je n'avais pas craqué depuis 5 jours. Pas parce que je me retenais. L'envie était juste moins forte. J'ai encore des soirs compliqués, mais maintenant je sais quoi faire quand ça arrive.",
   },
   {
     name: "Aurélie B.",
     initial: "A",
     age: 43,
+    highlight: "j'ai compris que je mangeais pour gérer mon anxiété, pas la faim.",
     text: "Je mangeais en cachette. Dans ma voiture, dans les placards après que mon mari soit couché. J'avais honte mais je n'arrivais pas à m'arrêter. J'étais vraiment sceptique sur cette approche. Mais après 4 semaines, j'ai compris que je mangeais pour gérer mon anxiété, pas la faim. C'est pas magique. Il y a encore des mauvais jours, mais je ne me cache plus. Et ça, c'est énorme pour moi.",
   },
   {
     name: "Justine R.",
     initial: "J",
     age: 29,
+    highlight: "j'ai utilisé le bouton urgence et j'ai tenu.",
     text: "Je grignote depuis le lycée dès que je stresse. Les exercices m'ont aidée à identifier les déclencheurs sur le moment, vraiment. Trois semaines après le début, j'ai traversé une semaine de stress intense au boulot sans compulsion. Enfin, une seule le mardi soir. Mais j'ai utilisé le bouton urgence et j'ai tenu. Avant, je n'aurais pas su quoi faire de cette envie.",
   },
 ];
@@ -53,15 +56,17 @@ const ProofSection = () => (
                 ))}
               </div>
             </div>
-            <p className="text-body text-sm text-foreground/75 leading-relaxed mb-6 italic">
-              {t.text}
+            <p className="text-body text-sm text-foreground leading-relaxed mb-6">
+              {t.text.split(t.highlight)[0]}
+              <strong className="font-semibold">{t.highlight}</strong>
+              {t.text.split(t.highlight)[1]}
             </p>
             <div className="flex items-center gap-3 mt-auto">
               <div className="w-10 h-10 rounded-full bg-accent/70 flex items-center justify-center text-display text-primary font-medium">
                 {t.initial}
               </div>
               <div>
-                <span className="text-body text-sm text-foreground/80 block">{t.name}</span>
+                <span className="text-body text-sm text-foreground/90 block">{t.name}</span>
                 <span className="text-body text-xs text-muted-foreground">{t.age} ans</span>
               </div>
             </div>

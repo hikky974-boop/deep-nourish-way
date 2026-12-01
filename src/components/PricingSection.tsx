@@ -104,6 +104,10 @@ const PricingSection = () => (
               />
             </div>
 
+            <p className="text-body text-base text-muted-foreground mb-2">
+              Valeur totale : <s>1&nbsp;589&nbsp;€</s>
+            </p>
+
             <div className="flex items-baseline gap-3 mb-2 flex-wrap">
               <span
                 className="text-display text-5xl sm:text-6xl md:text-7xl font-light leading-none tracking-tight"
@@ -149,7 +153,7 @@ const PricingSection = () => (
             </p>
           </div>
 
-          <p className="text-body text-xs text-muted-foreground/80 mt-4 text-center md:text-left break-words">
+          <p className="text-body text-xs text-muted-foreground mt-4 text-center md:text-left break-words">
             Tarif réservé aux premiers utilisateurs qui rejoignent le programme.
           </p>
         </div>
