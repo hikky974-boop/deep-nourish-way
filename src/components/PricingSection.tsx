@@ -4,6 +4,10 @@ import { Button } from "@/components/ui/button";
 import summaryVase from "@/assets/summary-vase.jpg";
 import { quizUrl } from "@/lib/links";
 import AppLink from "@/components/AppLink";
+import BadgeSatisfaiteRemboursee from "@/components/BadgeSatisfaiteRemboursee";
+import BadgeUniqueFrance from "@/components/BadgeUniqueFrance";
+
+const badgeShadow = { filter: "drop-shadow(0 6px 10px rgba(33,61,50,0.18))" } as const;
 
 const points = [
   "Satisfaite ou remboursée à 100 %",
@@ -68,13 +72,14 @@ const PricingSection = () => (
           </ul>
 
           <div className="bg-warm-glow/60 rounded-lg p-4 sm:p-6 border border-border/50 min-w-0 mb-8">
-            <h3 className="text-display text-2xl font-medium mb-4">Tes 4 bonus offerts</h3>
+            <h3 className="text-display text-2xl font-medium mb-4">Tes 5 bonus offerts</h3>
             <ul className="space-y-3 text-body text-sm text-foreground/85">
               {[
                 "Bonus 1 : La Matrice des 7 Déclencheurs Inconscients (valeur 97 €)",
                 "Bonus 2 : Le Protocole « Lendemain de Craquage : Effacement de la Culpabilité » (valeur 77 €)",
                 "Bonus 3 : Le Pack Terrain « Soirée Netflix Sans Grignotage » (valeur 97 €)",
                 "Bonus 4 : Ton Bilan Initial de Profilage Neuro-Alimentaire (valeur 67 €)",
+                "Bonus 5 : 2 séances live de questions-réponses avec une professionnelle, spécialiste du drainage lymphatique et praticienne de la méthode Lunaé (plus de 8 000 femmes accompagnées) (valeur 197 €)",
               ].map((bonus) => (
                 <li key={bonus} className="flex items-start gap-3 min-w-0">
                   <Check className="w-4 h-4 text-primary mt-1 shrink-0" strokeWidth={2} />
@@ -82,9 +87,23 @@ const PricingSection = () => (
                 </li>
               ))}
             </ul>
+            <p className="text-body text-xs italic text-muted-foreground mt-3">
+              Réservé aux 100 prochaines clientes
+            </p>
           </div>
 
           <div className="bg-card rounded-2xl p-4 sm:p-6 md:p-8 border border-border/50 min-w-0">
+            <div className="flex items-center justify-center gap-[14px] mb-6 min-w-0">
+              <BadgeSatisfaiteRemboursee
+                className="w-[120px] md:w-[140px] h-auto"
+                style={badgeShadow}
+              />
+              <BadgeUniqueFrance
+                className="w-[120px] md:w-[140px] h-auto"
+                style={badgeShadow}
+              />
+            </div>
+
             <div className="flex items-baseline gap-3 mb-2 flex-wrap">
               <span
                 className="text-display text-5xl sm:text-6xl md:text-7xl font-light leading-none tracking-tight"

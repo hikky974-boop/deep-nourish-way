@@ -3,6 +3,10 @@ import { Zap, Headphones, ListChecks, CalendarCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroDoorway from "@/assets/hero-doorway.png";
 import { quizUrl } from "@/lib/links";
+import BadgeSatisfaiteRemboursee from "@/components/BadgeSatisfaiteRemboursee";
+import BadgeUniqueFrance from "@/components/BadgeUniqueFrance";
+
+const badgeShadow = { filter: "drop-shadow(0 6px 10px rgba(33,61,50,0.18))" } as const;
 
 const badges = [
   { icon: Zap, label: "Satisfaite ou remboursée · 33 jours" },
@@ -97,6 +101,12 @@ const HeroSection = () => {
           <p className="text-body text-xs text-foreground/70 mb-8">
             Environ 4 minutes · bilan personnalisé · protocole de 33 jours proposé ensuite
           </p>
+
+          {/* Badges de garantie */}
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-[14px] -mt-4 mb-8">
+            <BadgeSatisfaiteRemboursee className="w-[90px] h-auto" style={badgeShadow} />
+            <BadgeUniqueFrance className="w-[90px] h-auto" style={badgeShadow} />
+          </div>
 
           {/* Pills — wrap sur mobile/tablette, ligne unique sur desktop */}
           <div className="flex flex-wrap lg:flex-nowrap gap-1.5 sm:gap-2 lg:overflow-visible">
