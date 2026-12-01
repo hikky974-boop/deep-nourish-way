@@ -128,7 +128,7 @@ const PricingSection = () => (
               variant="hero"
               size="xl"
               asChild
-              className="w-full mb-3 shadow-md shadow-primary/20 text-sm sm:text-base px-3 sm:px-6 whitespace-nowrap"
+              className="w-full mb-3 shadow-md shadow-primary/20 h-auto min-h-12 py-3 text-[15px] sm:text-base px-5 sm:px-6 whitespace-normal text-center leading-snug"
             >
               <a href={quizUrl("pricing")}>
                 Faire mon diagnostic personnalisé

@@ -85,7 +85,7 @@ const HeroSection = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap items-center gap-3 sm:gap-5 mb-4">
-            <Button variant="hero" size="lg" asChild className="w-full sm:w-auto">
+            <Button variant="hero" size="lg" asChild className="w-full sm:w-auto h-auto min-h-12 py-3 px-5 sm:px-10 text-[15px] sm:text-base whitespace-normal text-center leading-snug">
               <a href={quizUrl("hero")}>
                 Faire mon diagnostic personnalisé
               </a>

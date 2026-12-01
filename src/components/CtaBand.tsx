@@ -13,7 +13,7 @@ const CtaBand = ({ source, text }: { source: string; text: string }) => (
       className="max-w-xl mx-auto text-center"
     >
       <p className="text-display text-2xl md:text-3xl font-light mb-6 leading-snug">{text}</p>
-      <Button variant="hero" size="lg" asChild className="w-full sm:w-auto">
+      <Button variant="hero" size="lg" asChild className="w-full sm:w-auto h-auto min-h-12 py-3 px-5 sm:px-10 text-[15px] sm:text-base whitespace-normal text-center leading-snug">
         <a href={quizUrl(source)}>Faire mon diagnostic personnalisé</a>
       </Button>
       <p className="text-body text-xs text-muted-foreground mt-3">
