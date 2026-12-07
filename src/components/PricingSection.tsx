@@ -144,6 +144,9 @@ const PricingSection = () => (
                 Offrir Lunaé
               </AppLink>
             </Button>
+            <p className="text-body text-xs text-muted-foreground mb-3 text-center leading-relaxed">
+              147 € en un seul paiement · 12 mois d'accès pour le bénéficiaire dès la première activation du lien individuel à usage unique, sans abonnement ni prélèvement automatique. Le paiement du cadeau ne donne pas accès à l'acheteur.
+            </p>
 
             <p className="flex items-center justify-center gap-1.5 text-body text-xs text-muted-foreground">
               <Lock className="w-3 h-3 shrink-0" /> Paiement sécurisé

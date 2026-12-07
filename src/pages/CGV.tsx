@@ -126,6 +126,12 @@ const CGV = () => (
         <p>
           La période de douze (12) mois commence à la date de confirmation du premier paiement. Pour bénéficier d'une nouvelle période d'accès après son expiration, le Client doit effectuer une nouvelle commande et accepter les CGV alors en vigueur.
         </p>
+        <p>
+          Pour les cadeaux achetés à compter de la mise en ligne des présentes conditions relatives aux cadeaux, le prix est de 147 € TTC en un seul paiement. Par dérogation au point de départ de l'accès individuel, le bénéficiaire dispose de douze (12) mois d'accès à compter de la première activation du lien individuel à usage unique, sans abonnement ni prélèvement automatique. Aucune date limite d'activation du cadeau n'est imposée. Le paiement du cadeau ne donne pas accès à l'acheteur. Le bénéficiaire peut refaire le parcours pendant ces douze (12) mois ; au terme de cette période, l'accès prend fin automatiquement et il peut acheter un nouvel accès avec le même compte.
+        </p>
+        <p>
+          Les cadeaux déjà achetés avant la mise en ligne de ces conditions restent régis par les conditions convenues lors de leur achat, même s'ils sont activés ultérieurement. Tout accès à vie déjà accordé est conservé.
+        </p>
       </Section>
 
       <Section num="4" title="Étendue de l'accès">
