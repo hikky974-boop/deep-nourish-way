@@ -6,6 +6,7 @@ import { quizUrl } from "@/lib/links";
 import AppLink from "@/components/AppLink";
 import BadgeSatisfaiteRemboursee from "@/components/BadgeSatisfaiteRemboursee";
 import BadgeUniqueFrance from "@/components/BadgeUniqueFrance";
+import { isChristmasOfferActive } from "@/lib/christmasOffer";
 
 const badgeShadow = { filter: "drop-shadow(0 6px 10px rgba(33,61,50,0.18))" } as const;
 
@@ -93,6 +94,27 @@ const PricingSection = () => (
           </div>
 
           <div className="bg-card rounded-2xl p-4 sm:p-6 md:p-8 border border-border/50 min-w-0">
+            {isChristmasOfferActive() && (
+              <div
+                className="rounded-[14px] border px-3 py-3 sm:px-3.5 sm:py-3.5 mb-6 text-center"
+                style={{ backgroundColor: "#fbf3e2", borderColor: "#e2c98f" }}
+              >
+                <p
+                  className="text-body text-[11px] sm:text-xs uppercase tracking-[0.14em] font-bold leading-relaxed"
+                  style={{ color: "#9a7533" }}
+                >
+                  🎁 Offre de Noël · Lunaé à deux
+                </p>
+                <p className="text-body text-sm leading-relaxed mt-1" style={{ color: "#5e5a55" }}>
+                  Jusqu'au 24 décembre, tu reçois en plus{" "}
+                  <strong className="font-bold" style={{ color: "#8c2433" }}>
+                    un accès Lunaé complet à offrir
+                  </strong>{" "}
+                  à une proche.
+                </p>
+              </div>
+            )}
+
             <div className="flex items-center justify-center gap-[14px] mb-6 min-w-0">
               <BadgeSatisfaiteRemboursee
                 className="w-[120px] md:w-[140px] h-auto"

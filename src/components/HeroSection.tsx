@@ -5,6 +5,7 @@ import heroDoorway from "@/assets/hero-doorway.png";
 import { quizUrl } from "@/lib/links";
 import BadgeSatisfaiteRemboursee from "@/components/BadgeSatisfaiteRemboursee";
 import BadgeUniqueFrance from "@/components/BadgeUniqueFrance";
+import { isChristmasOfferActive } from "@/lib/christmasOffer";
 
 const badgeShadow = { filter: "drop-shadow(0 6px 10px rgba(33,61,50,0.18))" } as const;
 
@@ -82,6 +83,15 @@ const HeroSection = () => {
             déclencheurs. Audios guidés, bouton d’urgence et coach IA t’accompagnent pendant
             33&nbsp;jours.
           </p>
+
+          {isChristmasOfferActive() && (
+            <p
+              className="text-body text-xs -mt-5 mb-4 text-center sm:text-left leading-relaxed"
+              style={{ color: "#8c2433" }}
+            >
+              🎁 Jusqu'au 24 décembre : un accès offert pour une proche
+            </p>
+          )}
 
           <div className="flex flex-col sm:flex-row flex-wrap items-center gap-3 sm:gap-5 mb-4">
             <Button variant="hero" size="lg" asChild className="w-full sm:w-auto h-auto min-h-12 py-3 px-5 sm:px-10 text-[15px] sm:text-base whitespace-normal text-center leading-snug">
